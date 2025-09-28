@@ -7,9 +7,9 @@ Este projeto faz parte do Módulo 3 do curso **Power BI Analyst** e tem como obj
 ## 🗂️ Estrutura do Projeto
 
 📁 `Desafio de Projeto`  
-├──📁 `BD`
-|    ├── `script_bd_company.sql` – Script de criação da base de dados  
-|    ├── `insercao_de_dados_e_queries_sql.sql` – Inserção de dados e consultas SQL  
+├── 📁 `BD - Banco de dados`  
+│   ├── `script_bd_company.sql` – Criação da base de dados  
+│   └── `insercao_de_dados_e_consultas_sql.sql` – Inserção de dados e consultas  
 
 ## 🛠️ Tecnologias Utilizadas
 

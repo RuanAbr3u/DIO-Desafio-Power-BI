@@ -8,8 +8,8 @@ Este projeto faz parte do Módulo 3 do curso **Power BI Analyst** e tem como obj
 
 📁 `Desafio de Projeto`  
 ├──📁 `BD`
-├── `script_bd_company.sql` – Script de criação da base de dados  
-├── `insercao_de_dados_e_queries_sql.sql` – Inserção de dados e consultas SQL  
+|    ├── `script_bd_company.sql` – Script de criação da base de dados  
+|    ├── `insercao_de_dados_e_queries_sql.sql` – Inserção de dados e consultas SQL  
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -50,7 +50,7 @@ Este projeto faz parte do Módulo 3 do curso **Power BI Analyst** e tem como obj
 ## 📷 Exemplo de Dashboard
 
 > O dashboard final apresenta uma visão consolidada dos dados da empresa, com gráficos interativos e KPIs que facilitam a tomada de decisão.
-[Dashboard Power BI](imagens\Dashboard_000.png)
+![Dashboard Power BI](Imagens\Dashboard_000.png)
 
 
 ## 📎 Referência

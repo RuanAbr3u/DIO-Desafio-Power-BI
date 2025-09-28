@@ -1,42 +1,58 @@
-# 📊 Desafio Power BI - DIO
+# 💼 Desafio de Projeto – Power BI Analyst
 
-Este repositório contém a entrega do **Desafio de Projeto da DIO - Criando Relatórios Interativos com Power BI**.  
-O objetivo foi desenvolver um **dashboard interativo** baseado no conjunto de dados **Sample Financials**, aplicando conceitos de modelagem, design de relatórios e boas práticas de visualização.
+## 📌 Visão Geral
 
----
+Este projeto faz parte do Módulo 3 do curso **Power BI Analyst** e tem como objetivo aplicar conhecimentos de **modelagem de dados**, **integração com MySQL na Azure**, e **visualização com Power BI**. A proposta é transformar dados brutos em insights estratégicos para análise corporativa.
 
-## 🚀 Objetivo do Projeto
-- Reproduzir (e aprimorar) um relatório prático em Power BI.  
-- Utilizar botões de navegação para fornecer melhor **navegabilidade** entre páginas.  
-- Criar segmentadores e interações dinâmicas para explorar os dados de forma flexível.  
-- Publicar o relatório no **Power BI Service**, deixando-o acessível online.
+## 🗂️ Estrutura do Projeto
 
----
+📁 `Desafio de Projeto`  
+├──📁 `BD`
+├── `script_bd_company.sql` – Script de criação da base de dados  
+├── `insercao_de_dados_e_queries_sql.sql` – Inserção de dados e consultas SQL  
 
 ## 🛠️ Tecnologias Utilizadas
-- [Power BI Desktop](https://powerbi.microsoft.com/)  
-- Dataset: **Sample Financials** (disponível [aqui](https://github.com/julianazanelatto/power_bi_analyst))  
-- GitHub para versionamento e portfólio  
 
----
+- **MySQL Azure** – Hospedagem e gerenciamento do banco de dados  
+- **Power BI** – Conexão, transformação e visualização dos dados  
+- **MySQL Workbench** – Interface para execução de scripts e queries  
+- **GitHub** – Versionamento e compartilhamento do projeto  
 
-## 📌 Estrutura do Dashboard
-✔️ Página 1:  
-- Layout personalizado com objetos de design  
-- Gráficos interativos sobre vendas, lucro e segmentos de clientes  
-- Segmentadores e botões de navegação  
+## 🔄 Etapas Realizadas
 
-✔️ Página 2:  
-- Visão complementar dos indicadores  
-- Diferentes visuais sobre o mesmo assunto utilizando **indicadores e botões**  
-- Análises comparativas e insights adicionais  
+### 1. Criação da Base de Dados
+- Instância MySQL criada na Azure  
+- Execução do script `script_bd_company.sql` para estruturação das tabelas  
 
----
+### 2. Inserção e Consulta de Dados
+- População das tabelas com `insercao_de_dados_e_queries_sql.sql`  
+- Consultas para validação e análise inicial  
 
-## 📷 Demonstração
-👉 Inclua aqui imagens ou GIFs do seu relatório:  
+### 3. Integração com Power BI
+- Conexão direta com o banco MySQL Azure  
+- Transformações no Power Query:
+  - Conversão de tipos  
+  - Junção de tabelas (`employee`, `department`, `dependent`)  
+  - Criação de colunas calculadas  
+  - Tratamento de valores nulos  
 
-![Dashboard Power BI](Dashboard_000.png)
-![Dashboard Power BI](Dashboard_001.png) 
+### 4. Modelagem Estrela
+- Tabela fato: salários e colaboradores  
+- Tabelas dimensão: departamentos, gerentes, localização  
 
----
+### 5. Visualizações Criadas
+- 📊 Salário por departamento  
+- 👩‍💼 Distribuição por sexo  
+- 🌍 Mapa de localização  
+- 📈 Comparativo de salários (máximo, mínimo, média)  
+- 📌 Número de colaboradores  
+
+## 📷 Exemplo de Dashboard
+
+> O dashboard final apresenta uma visão consolidada dos dados da empresa, com gráficos interativos e KPIs que facilitam a tomada de decisão.
+[Dashboard Power BI](imagens\Dashboard_000.png)
+
+
+## 📎 Referência
+
+Este projeto foi baseado no repositório público da [Juliana Zanelatto](https://github.com/julianazanelatto/power_bi_analyst), disponível [aqui](https://github.com/julianazanelatto/power_bi_analyst/tree/main/M%C3%B3dulo%203/Desafio%20de%20Projeto).
